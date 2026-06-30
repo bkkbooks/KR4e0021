@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4e0021/WYG/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 陸
+  hash: sha256:99c46cc52ad010b0c01be9b085f4ae0b110881783f3da50b9d108d7f2d0cdae5
+metadata:
+  title: 密菴藁
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-12 01:28:48.890768'
+  source:
+    repository: kanripo
+    path: KR4e0021/KR4e0021_012.txt
+hash: sha256:e0c0802f20bd8be1463a4d8f7d33307ab7a408d988b1ba490de5ccb2e09cba79

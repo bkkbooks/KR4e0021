@@ -1,0 +1,121 @@
+canonical_identifier: bkk:krp/KR4e0021/bkk/v1/markers/6
+seq: 6
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4e0021_SBCK_006-1a01}
+  - {type: variant, offset: 0, length: 461, content: 宻菴詩藁後序余自㓜時余先人常率余拜從姑之夫宻菴扵蓀溪先人嘗謂宻菴曰吾児年雖㓜姿頗敏願君親教之宻菴曰凢從余㳺者咸以覺覺之吾寕舎姻戚而外頋㦲後先人旣殁而宻菴比㳺齊魯晋趙燕魏之郊閲数歲始歸田里而余年稍長復拜宻菴扵蓀溪則慨余先人所與之語遂俯而教之撃蒙發蔀靡所不至常語以天地隂陽五行萬化微妙至極之理堯舜禹湯文武周孔治世不易之道六經傳記百氏子史之格言與夫制作之繩墨學書之徑庭無不指授漸磨淬礪兾余成學寔不後吾先人之所謂㢤非謹義其孰能然乎洪武十有六年冬而宻菴領薦于朝出僉閩憲則余莫能從以竹嗚呼宻菴之誨靡能尽听宻菴之學靡能盡傳和風未暢甘雨未濡焦未沃而枯未甦深有企扵宻菴而終余之所未至不幸遽絶余巳逝可勝痛㢤可勝痛㢤然其殁後之六年余亦察薦于天官遂得拜命南宫裒宻菴所著詩文凢十卷編類成帙置諸座右嘗與四方往来鴻生碩彦相加訂証閲八年始克先鋟梓詩然詩五卷卷以天干為第其卷文帙亦如之嗟夫宻菴之詩𥙷誌闕証史繆動関丗教足厚風俗人𣣔閟而不傳自有不容扵不傳矣其詩體裁音莭声律髙下則九灵山人戴先生良備𫐠之矣余何敢言㢤始書鋟梓之歲月云洪武戊寅春正月上丁沛郡劉翼南謹序, WYG: ''}
+  - {type: 'kr:newline', offset: 6, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl2}
+  - {type: line-break, offset: 6, content: '', id: KR4e0021_SBCK_006-1a02}
+  - {type: variant, offset: 17, length: 1, content: 從, SBCK: 􅀙}
+  - {type: 'kr:newline', offset: 28, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl3}
+  - {type: line-break, offset: 28, content: '', id: KR4e0021_SBCK_006-1a03}
+  - {type: 'kr:newline', offset: 50, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl4}
+  - {type: line-break, offset: 50, content: '', id: KR4e0021_SBCK_006-1a04}
+  - {type: variant, offset: 50, length: 1, content: 從, SBCK: 􅀙}
+  - {type: variant, offset: 56, length: 1, content: 覺, SBCK: 􅁴}
+  - {type: variant, offset: 57, length: 1, content: 覺, SBCK: 􅁴}
+  - {type: 'kr:newline', offset: 72, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl5}
+  - {type: line-break, offset: 72, content: '', id: KR4e0021_SBCK_006-1a05}
+  - {type: variant, offset: 88, length: 1, content: 歲, SBCK: 􅀊}
+  - {type: 'kr:newline', offset: 94, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl6}
+  - {type: line-break, offset: 94, content: '', id: KR4e0021_SBCK_006-1a06}
+  - {type: variant, offset: 106, length: 1, content: 慨, SBCK: 􅁣}
+  - {type: 'kr:newline', offset: 116, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl7}
+  - {type: line-break, offset: 116, content: '', id: KR4e0021_SBCK_006-1a07}
+  - {type: 'kr:newline', offset: 138, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl8}
+  - {type: line-break, offset: 138, content: '', id: KR4e0021_SBCK_006-1a08}
+  - {type: 'kr:newline', offset: 160, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl9}
+  - {type: line-break, offset: 160, content: '', id: KR4e0021_SBCK_006-1a09}
+  - {type: variant, offset: 179, length: 1, content: 徑, SBCK: 􅈳}
+  - {type: 'kr:newline', offset: 182, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl10}
+  - {type: line-break, offset: 182, content: '', id: KR4e0021_SBCK_006-1a10}
+  - {type: 'kr:newline', offset: 204, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl11}
+  - {type: line-break, offset: 204, content: '', id: KR4e0021_SBCK_006-1a11}
+  - {type: 'kr:newline', offset: 226, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl12}
+  - {type: line-break, offset: 226, content: '', id: KR4e0021_SBCK_006-1a12}
+  - {type: variant, offset: 233, length: 1, content: 從, SBCK: 􅀙}
+  - {type: 'kr:newline', offset: 248, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl13}
+  - {type: page-break, offset: 248, content: '', id: KR4e0021_SBCK_006-1b}
+  - {type: 'kr:newline', offset: 248, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl14}
+  - {type: line-break, offset: 248, content: '', id: KR4e0021_SBCK_006-1b01}
+  - {type: 'kr:newline', offset: 270, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl15}
+  - {type: line-break, offset: 270, content: '', id: KR4e0021_SBCK_006-1b02}
+  - {type: variant, offset: 284, length: 1, content: 遽, SBCK: 􅃍}
+  - {type: 'kr:newline', offset: 292, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl16}
+  - {type: line-break, offset: 292, content: '', id: KR4e0021_SBCK_006-1b03}
+  - {type: 'kr:newline', offset: 314, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl17}
+  - {type: line-break, offset: 314, content: '', id: KR4e0021_SBCK_006-1b04}
+  - {type: variant, offset: 328, length: 1, content: 類, SBCK: 􅀋}
+  - {type: 'kr:newline', offset: 336, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl18}
+  - {type: line-break, offset: 336, content: '', id: KR4e0021_SBCK_006-1b05}
+  - {type: 'kr:newline', offset: 357, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl19}
+  - {type: line-break, offset: 357, content: '', id: KR4e0021_SBCK_006-1b06}
+  - {type: 'kr:newline', offset: 379, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl20}
+  - {type: line-break, offset: 379, content: '', id: KR4e0021_SBCK_006-1b07}
+  - {type: variant, offset: 381, length: 1, content: 𥙷, SBCK: 􅀘}
+  - {type: variant, offset: 396, length: 1, content: 𣣔, SBCK: 􅁒}
+  - {type: 'kr:newline', offset: 401, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl21}
+  - {type: line-break, offset: 401, content: '', id: KR4e0021_SBCK_006-1b08}
+  - {type: 'kr:newline', offset: 423, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl22}
+  - {type: line-break, offset: 423, content: '', id: KR4e0021_SBCK_006-1b09}
+  - {type: variant, offset: 429, length: 1, content: 𫐠, SBCK: 􅄒}
+  - {type: variant, offset: 442, length: 1, content: 歲, SBCK: 􅀊}
+  - {type: 'kr:newline', offset: 445, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl23}
+  - {type: line-break, offset: 445, content: '', id: KR4e0021_SBCK_006-1b10}
+  - {type: 'kr:newline', offset: 461, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl24}
+  - {type: page-break, offset: 461, content: '', id: KR4e0021_SBCK_006-2a}
+  - {type: 'kr:newline', offset: 461, content: '
+
+      ', id: KR4e0021_krp_006-bkkkrnewl25}
+  back: []
+hash: sha256:4d7e95b67d42642752fa333769d4d3a30b28a94b4ab549481ecda98aaec1938d
