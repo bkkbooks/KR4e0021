@@ -20,20 +20,26 @@ markers:
   - {type: page-break, offset: 4, content: '', id: KR4e0021_WYG_000-4a, image: WYG1228/WYG1228-0079a.png}
   - {type: variant, offset: 9, length: 2, content: 淵閣, WYG: 氣益壯奈何不一二年復以踈雋不羈棄去平生抱負百不一試而其志之可見者獨文而已原功之文肖其為人其立論閎以正其書事簡以悉其序記銘贊雅健而竒警其詩歌彬蔚而穠麗庶幾傑出一時流輩無敢與並者原功既東還故里攜其所}
   - {type: variant, offset: 12, length: 1, content: 錄, WYG: 宻庵稿若干巻授予曰吾所與游而久}
+  - {type: substitution, offset: 12, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: variant, offset: 14, length: 16, content: 爲八卷本據提要言自永樂大典中輯錄, WYG: 誰歟惟是文章宜有序敢以請於子予不得辭謹為論次其學之有得孟韓者書于簡首使世知原功之文非徒粉澤遒宻之是務}
   - {type: page-break, offset: 14, content: '', id: KR4e0021_WYG_000-4b, image: WYG1228/WYG1228-0079b.png}
+  - {type: substitution, offset: 14, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'kr:newline', offset: 25, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl3}
   - {type: line-break, offset: 25, content: '', id: KR4e0021_SBCK_015-1a03}
+  - {type: substitution, offset: 29, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: variant, offset: 31, length: 3, content: 成蓋原, WYG: 其傑出一時者盖由有氣以充之而又能}
   - {type: variant, offset: 36, length: 4, content: 亡佚乆矣, WYG: 以學也原功㑹稽之上虞人名肅字原功宻庵乃别號也故以題其稿云金華戴良序又序}
+  - {type: substitution, offset: 38, original: 乆, replacement: 久, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19497}}
   - {type: variant, offset: 41, length: 0, content: '', WYG: 友謝先生原功天下之豪俊人也居}
   - {type: variant, offset: 42, length: 18, content: 辛未殘臘於厰肆覯此洪武刋本驚爲罕秘亟, WYG: 越之鄙越人無少長望見原功皆畏服始原功壯時閉影讀書期}
   - {type: 'kr:newline', offset: 48, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl4}
   - {type: line-break, offset: 48, content: '', id: KR4e0021_SBCK_015-1a04}
+  - {type: substitution, offset: 56, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
+  - {type: substitution, offset: 58, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20732}}
   - {type: variant, offset: 61, length: 3, content: 善價收, WYG: 事功見于世當元}
   - {type: variant, offset: 65, length: 1, content: 已, WYG: 季抱其所學試藝江浙鄉闈不即售僅取一校官以去後值兵起浮沉藩鎮者久之入國朝嘗被簡拔入禮局與太常諸儒同攷禮繼為忌者所不容遂出贊郡政千里外又以胥鋪見黜困}
   - {type: page-break, offset: 65, content: '', id: KR4e0021_WYG_000-5a, image: WYG1228/WYG1228-0079c.png}
@@ -42,15 +48,20 @@ markers:
 
       ', id: KR4e0021_krp_015-bkkkrnewl5}
   - {type: line-break, offset: 71, content: '', id: KR4e0021_SBCK_015-1a05}
+  - {type: substitution, offset: 90, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
   - {type: 'kr:newline', offset: 94, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl6}
   - {type: line-break, offset: 94, content: '', id: KR4e0021_SBCK_015-1a06}
+  - {type: substitution, offset: 94, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: variant, offset: 99, length: 57, content: 之北平館庫夫以乾隆全盛之日徵書詔下海内圖書鱗集館閣提要即云傳本乆稀藏書家罕著於錄而余乃於無意中同時並獲兩帙斯亦奇矣, WYG: ''}
   - {type: 'kr:newline', offset: 117, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl7}
   - {type: line-break, offset: 117, content: '', id: KR4e0021_SBCK_015-1a07}
+  - {type: substitution, offset: 117, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
+  - {type: substitution, offset: 130, original: 乆, replacement: 久, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19497}}
+  - {type: substitution, offset: 138, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: 'kr:newline', offset: 141, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl8}
@@ -61,18 +72,24 @@ markers:
 
       ', id: KR4e0021_krp_015-bkkkrnewl9}
   - {type: line-break, offset: 164, content: '', id: KR4e0021_SBCK_015-1a09}
+  - {type: substitution, offset: 168, original: 黒, replacement: 黑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19580}}
+  - {type: substitution, offset: 173, original: 䦨, replacement: 闌, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-5847}}
   - {type: 'kr:newline', offset: 187, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl10}
   - {type: line-break, offset: 187, content: '', id: KR4e0021_SBCK_015-1a10}
+  - {type: substitution, offset: 190, original: 寜, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19886}}
+  - {type: substitution, offset: 208, original: 攷, replacement: 考, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16303}}
   - {type: 'kr:newline', offset: 210, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl11}
   - {type: line-break, offset: 210, content: '', id: KR4e0021_SBCK_015-1a11}
+  - {type: substitution, offset: 215, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'kr:newline', offset: 232, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl12}
   - {type: line-break, offset: 232, content: '', id: KR4e0021_SBCK_015-1a12}
+  - {type: substitution, offset: 241, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'kr:newline', offset: 255, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl13}
@@ -81,6 +98,8 @@ markers:
 
       ', id: KR4e0021_krp_015-bkkkrnewl14}
   - {type: line-break, offset: 255, content: '', id: KR4e0021_SBCK_015-1b01}
+  - {type: substitution, offset: 260, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
+  - {type: substitution, offset: 272, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: 'kr:newline', offset: 278, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl15}
@@ -99,6 +118,7 @@ markers:
   - {type: line-break, offset: 347, content: '', id: KR4e0021_SBCK_015-1b05}
   - {type: variant, offset: 349, length: 1, content: 負, SBCK: 􅀒}
   - {type: variant, offset: 353, length: 8, content: 得志於有司遂遍游, WYG: 偶漠然無所向聞}
+  - {type: substitution, offset: 360, original: 游, replacement: 遊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17515}}
   - {type: variant, offset: 365, length: 0, content: '', WYG: 之雄壯其山則有泰岱恒嶽太行之崛峍其水則有江淮沔濟汝潁之汹涌伏羲堯舜禹湯文武之故都孔顔鄒孟之故里與夫戰國王侯将相之丘墓咸在焉於是由金陵走濟南走太原}
   - {type: variant, offset: 367, length: 1, content: 於, WYG: 吳楚}
   - {type: 'kr:newline', offset: 370, content: '
@@ -240,6 +260,7 @@ markers:
   - {type: line-break, offset: 416, content: '', id: KR4e0021_SBCK_015-1b08}
   - {type: variant, offset: 417, length: 4, content: 職寘於法, WYG: 可攀次舎弟忠過思南望鄉崖韻五溪風俗共雲山王化漸摩古所難綵服洞氓雙脚健雕鞍使者赤心殫望鄉崖峻雲飛白鎮逺溪深瘴草斑自是成名須努力男兒休恐不生還望臺髙臺突兀俯晴空漢主旌旂在眼中西倚太行寒翠重北臨滹水碧波通乾坤再造中興業日月長懸佐命功誰料雲臺圗畫黯依然魏闕起奸雄逍遥臺逍遥臺倚青天外玩物何須與物齊}
   - {type: page-break, offset: 417, content: '', id: KR4e0021_WYG_003-11b, image: WYG1228/WYG1228-0106d.png}
+  - {type: substitution, offset: 418, original: 寘, replacement: 置, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17598}}
   - {type: variant, offset: 422, length: 0, content: '', WYG: 水㳺魚觀未了穿花飛蝶夢先迷悠悠䝉縣閒雲近𣺌𣺌濠梁落日低若得先生從説劔乾坤容易息征鞞歌風臺秉鉞歸來士若林登臺何故泣沾襟應縁信布成梟首可但風雲感壯心天入碭間佳氣盡亭臨泗上碧流深大風章在誰歌得擊筑兒童振楚音姑蘇臺鳥喙含羞還故國蛾眉揚笑入深宫龍舟夜醉天池月仙樂秋傳桂苑風錯料敵讎難遽復那知霸業易成空層臺景物如前日麋鹿自逰春草豐滹沱早發小車欲發候鳴雞榆栁參天路不迷斗柄正垂滹水北月輪將落井陘西九霄健鵠曾傷翮萬里神駒敢散蹄忽見戌樓紅日上却觀瀛海躡丹梯題栁機仲所藏明皇躍馬圗開元天子騎龍馬來徃驪山及太平華萼樓中張五幄集賢殿裏校羣經不疑野鹿銜花卧却跨青騾首蜀行治亂有機如反手請觀臣結頌中興長至又見一陽生仲月誰知獨客最傷神天涯霜露深先壟塞上干戈隔故人無酒歩兵仍似醉偷金曲逆豈憂貧唯應天意同人意欲放梅花樹樹春瞻嶧亭次歐陽圭齋韻黄棟河西一草亭嶧山相對兩峯青雲浮魯觀無今古石刻秦文似日星㳺子臨流方歎逝醉翁行路已勞形亦知仁者偏多壽何必丹丘住福庭紫溪道中屬鉛山飛傳清晨度紫溪横空橋閣絶雲霓微波岸芷金鱗躍細雨山櫻翠羽啼北望帝鄉天咫尺南踰閩嶺路髙低皇華最感旬宣意弭節遲回大樹西謁朱文公祠詩在漳州府開元寺北登髙山趾西北城下陳北溪黄勉齋配食太守祠堂倚翠岡坐間龍象是陳黄草生書帶祇園裏樹蔚甘棠瘴海陽川岳何年如帶礪墉壕終古似金湯邊氓得離干戈苦一飯猶應祝聖皇入土門在獲鹿縣獲鹿城西第五陘土門岌嶪倚青𡨕秦皇何可塞行路漢將偏宜出勝兵地勢雄髙臨趙魏民風豪俠帶幽并鹿泉一曲如流玉為坐苔磯自濯纓至泉州府决漳州衞獄寓分司作莫道泉南非要地遥從海外控諸夷雲濤大舶來犀象烽櫓雄城駐虎貔正擬觀風敷帝徳先應决獄示皇威此時若有民愁嘆}
   - {type: page-break, offset: 422, content: '', id: KR4e0021_WYG_003-12a, image: WYG1228/WYG1228-0107a.png}
   - {type: page-break, offset: 422, content: '', id: KR4e0021_WYG_003-12b, image: WYG1228/WYG1228-0107b.png}
@@ -266,10 +287,13 @@ markers:
   - {type: variant, offset: 488, length: 10, content: 戊寅即此本也再刻於錫, WYG: 十八年春二月十九日余與右參議楊從道自漳郡還過福之鼓}
   - {type: variant, offset: 499, length: 5, content: 為隆慶已已, WYG: 登天風海濤亭因作}
   - {type: variant, offset: 505, length: 50, content: 刻於粤中為天啟乙丑北平館所收者是也顧有不可解者据從孫瑜序言原刻板藏縣庫四方學士宦游過此者求索無虚日不, WYG: 律其}
+  - {type: substitution, offset: 507, original: 粤, replacement: 粵, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20804}}
   - {type: 'kr:newline', offset: 508, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl25}
   - {type: line-break, offset: 508, content: '', id: KR4e0021_SBCK_015-1b12}
+  - {type: substitution, offset: 511, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
+  - {type: substitution, offset: 528, original: 据, replacement: 據, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17269}}
   - {type: 'kr:newline', offset: 531, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl26}
@@ -278,6 +302,8 @@ markers:
 
       ', id: KR4e0021_krp_015-bkkkrnewl27}
   - {type: line-break, offset: 531, content: '', id: KR4e0021_SBCK_015-2a01}
+  - {type: substitution, offset: 545, original: 游, replacement: 遊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17515}}
+  - {type: substitution, offset: 552, original: 虚, replacement: 虛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20813}}
   - {type: 'kr:newline', offset: 554, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl28}
@@ -302,15 +328,19 @@ markers:
       ', id: KR4e0021_krp_015-bkkkrnewl31}
   - {type: line-break, offset: 623, content: '', id: KR4e0021_SBCK_015-2a05}
   - {type: variant, offset: 624, length: 23, content: 展卷之餘横生荆棘余藏此本前數卷漫漶之處亦多因取, WYG: 正大溪夾岸萬山青官舸乗風五兩輕百粤分符新部使太微執法舊明星歲當甲子}
+  - {type: substitution, offset: 628, original: 横, replacement: 橫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20786}}
   - {type: 'kr:newline', offset: 646, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl32}
   - {type: line-break, offset: 646, content: '', id: KR4e0021_SBCK_015-2a06}
   - {type: variant, offset: 648, length: 66, content: 啟本互勘略加訂正兩本皆脱失者更就閲文津閣本補之其無可取証者咸付闕如第亦祇餘十一耳此本前有汪鏞題識一首文字簡略少所發明别有從孫瑜玄孫讜, WYG: 時泰春滿乾坤聖化行喜得同寅俱俊傑願持綱紀贊昇平}
+  - {type: substitution, offset: 648, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
+  - {type: substitution, offset: 659, original: 脱, replacement: 脫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19795}}
   - {type: 'kr:newline', offset: 669, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl33}
   - {type: line-break, offset: 669, content: '', id: KR4e0021_SBCK_015-2a07}
+  - {type: substitution, offset: 675, original: 証, replacement: 證, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20146}}
   - {type: 'kr:newline', offset: 692, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl34}
@@ -321,10 +351,12 @@ markers:
       ', id: KR4e0021_krp_015-bkkkrnewl35}
   - {type: line-break, offset: 715, content: '', id: KR4e0021_SBCK_015-2a09}
   - {type: variant, offset: 715, length: 87, content: 世孫師巖七世孫偉諸跋非此本所宜有然錄之卷端於此書重刻之源流藉以攷見亦不無禆益也茲以閣本檢核所佚詩文詳列其目於後然此本無而閣本有者亦得詩二首不知輯大典時於何取之疑莫能明矣乙亥七, WYG: ''}
+  - {type: substitution, offset: 732, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: 'kr:newline', offset: 738, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl36}
   - {type: line-break, offset: 738, content: '', id: KR4e0021_SBCK_015-2a10}
+  - {type: substitution, offset: 746, original: 攷, replacement: 考, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16303}}
   - {type: 'kr:newline', offset: 761, content: '
 
       ', id: KR4e0021_krp_015-bkkkrnewl37}
@@ -539,6 +571,7 @@ markers:
   - {type: page-break, offset: 810, content: '', id: KR4e0021_WYG_007-14b, image: WYG1228/WYG1228-0159b.png}
   - {type: page-break, offset: 810, content: '', id: KR4e0021_WYG_007-15a, image: WYG1228/WYG1228-0159c.png}
   - {type: page-break, offset: 810, content: '', id: KR4e0021_WYG_007-15b, image: WYG1228/WYG1228-0159d.png}
+  - {type: substitution, offset: 810, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20766}}
   - {type: variant, offset: 815, length: 1, content: 夀, WYG: 世彼漢唐宋有不足云矣在季亷將獲効用其亦執所治之經以往哉遂書以為贈贈王髙士禱雨詩序洪武十二年秋七月杭郡旱太守劉侯彦清率僚佐建壇于佑聖觀命觀主某禮致髙士王景舟將求雨澤遂相與即壇所齊潔三日太守爇香籲于天曰某承天子命以守杭郡實東南都㑹而布政使司所治土廣民稠民所頼以生者土所産之五榖也五榖槁而民就饑斯固守土者之責也其責有五寃獄未理歟徭役未均歟窮民未養歟遺賢未薦歟常祀未禋歟何亢陽之甚也願天降菑於我弗及無辜之民而即賜之以雨祀已髙士被紫霞之衣戴七星之冠佩蒼龍之劍容貌既肅升于壇表以太守禱雨之意逹於天地鬼神矣乃凝然而坐儼然若思心正氣順與造化者翕合焉頃之忽俯仰指頋若使鬼神上下奔走於青天白日中奮聲一呼而飄風起再呼而𤣥雲集三呼而雷電交至大雨如注三日乃霽田疇霑足而槁禾復實江河盈滿而膠舟復行郡人相慶莫不歸恵於太守太守則歸恵於髙士髙士又歸恵於天地鬼神而郡人疑焉君子曰人與天地鬼神本同一氣其理可以感通而無間乎顯幽然非太守之誠不足以感天地非髙士之術不足以役鬼神二者相須故能致霖雨而禦旱暵轉凶嵗而為豐年斯恵也豈無所歸哉郡人之疑既解而太守為徴大夫士詩歌以美景舟屬序於余余不得辭蓋聞之在神農時赤松子者實為雨師在成周時禬禜舞雩皆掌之官以禱水旱在大漢時董子仲舒欲晴蔽隂而縱陽欲雨閉陽而縱隂然則闔闢隂陽祈報鬼神使雨晹時若固儒者之事而治天下者亦未甞不以設官也自官失其守而儒者鮮或講之講之者􅉨􅉨遯於山林湖海間有若景舟出為郡邑檄鬼神禳水旱即人目以為道家之法嗚呼是果道家之法也耶雖然景舟甞業儒善歌詩寄跡道家者流得月鼎莫公一氣雷法又且游金門羽士鄧仲修氏凡所禱祈輙有靈應故余推太守所美景舟者而書之庶㡬作者之意也行春圖序上虞主簿史公周卿以府檄董築海隄工既訖且還官舍署文書矣而海鄉民庶不㤀公之恵愛也請于同郡趙鳴玉氏繪公行春圖屬序其事於予余聞之公作隄捍海役夫以萬實閲寒暑矣乃獨圖公行春何耶蓋公春時跨馬程督隄事廵行海上仰觀天宇則風日和煦俯察原野則草木勾萌與鳥飛魚泳於山水間者固足以適公胷中之樂矣然公不以為樂而以為憂於是諭凡役夫曰陽氣既蒸而土膏動矣爾得無思舉趾而畊乎倉庚載鳴而蠶且生矣爾得無念婦子之條彼桑乎顧以海隄未完不得遂私也能無感於其中乎亦孰知夫隄海正以衞桑田桑田在則爾之衣食可資焉以出也其可怠若工乎雖然衣食所資而弗獲及時以自力則將迫爾以寒飢斯吾憂也今吾縱爾歸農既乃服徭慎母役期為也衆如公令而咸便之是豈非公之行春能恵愛其民民欲圖焉以昭其不忘者乎抑余惟耕桑王政之本而典民社者所當竭心以率勸也今公職在佐邑且董隄役乃能拳拳於兹其真知政本哉使公由此以陞為賢令為良二千石為名公卿以佐天子益推其憂民之心而為政焉則恵愛之及民者藹然若春風之被萬物矣公其勉之遂書于行春圖上洪武七年正月人日㑹稽謝肅序吴遊藁序始余游于中吴也與雲林方先生為文字而相善及兵變而相失相失以来河山阻修而音問不相通或傳其仙去或疑其㓕影海山存乎否乎未可知也而日懸懸於予懐蓋予自姑蘓抵南京絶江渡淮奔走乎河北山東以南歸於越未甞不訪求先生於深山宻林乃得復㑹于舜江之野則於時已十年矣夫為别十年中間世故可勝言哉而言之亦惟相顧太息流涕耳流涕之餘授予文一編曰吾所著述殆不止此皆即所游之地而名焉惟是吴游藁㳺吴時所作子寔見而知之者宜為我序之予不敢辭則復于先生曰先生固甞游于吴矣夫吴東南之一都㑹也山有靈巖林屋之勝水有三江五湖之險而遺臺故苑舊家甲第仙佛之宫叅錯乎城郭之内外民俗富而財賦强故逹官貴人豪雋之士與夫羈客静者無不喜游焉其游何如不過即其山川風物之美觴咏娱嬉以各適其所樂而已烏有如先生之游哉先生以為吴乃讓王之國而子游北學孔子與聞堯舜文武周公之道得聖人一體為文學稱首流風餘韻未冺也斯其所以游焉者正欲以聖賢之道資進修之益耳豈徒藉乎山川風物以為觴咏娱嬉之適而止邪則先生之游異乎人之游也已惟其異乎人之游所以發而為文亦有以異乎人也雖然文豈易言哉堯舜文武周公之文禮樂政治皆是也蓋其道之充乎中而發於外者無非文如天之有氣則有日月星辰之光耀如地之有形則有山川草木之行列文實道之顯不可岐而二之也則子游之所以為學也諸子各以所見著書則不獨文與道二而道之裂也已無有純全者惟董仲舒氏曰正其誼不謀其利明其道不計其功揆其行事不戾斯言可不謂其文與道一者乎而韓愈氏曰所志於古不惟其辭之好好其道焉耳是亦知夫道之與文不可二矣然以實而考之則其文固未能一出於道况其下者乎文而一出於道惟周程張朱數君子耳且以太極圖説通書觀之其簡妙精粹㡬並聖經以其得孔孟不傳之學故能若是豈甞拘拘學為文哉予聞先生學文於待制栁公文獻黄公忠宣余公此三公學群聖賢之道者也所以授乎先生未必不合道與文為一而子游所以為學者亦在其中矣奚必待游吴而后有所作也哉第以斯文之作咸在於吴故題曰吴游藁耳是藁也記若干序若干誌若干銘賛若干五言若干歌行若干律詩若干合若干篇嗚呼載道之文當傳之天下豈獨吴哉豈獨吴哉遂書以為序宻菴集巻七欽定四庫全書宻庵集巻八明謝肅撰祭文祭浙江潮神文維洪武十七年歳次甲子春二月己巳朔越三日辛未亞中大夫福建等處提刑按察使陶垕仲朝列大夫福建等處提刑按察司副使費復初奉訓大夫福建等處提刑按察司僉事謝肅何履道謹以牲酒祭於浙江之神曰呉越之交浙江中界吐吞海潮或小或大滔天沃日雪湧霆轟憑其氣勢必有神靈烈烈伍王素車白馬倐隂而陽與濤上下赫赫武穆稱呉越王射潮使伏鐵箭若舂二王攸止妖遁鬼匿陽侯海若亦率乃職我維司憲偕彼同寅奉天子命將按八閩羣黎是綏百司是紏頑廉懦立風俗再造鎮靖一方實在此行道出淛江駕以艂艭惟神祐我濤波不驚蛟龍黿鼉滅跡潛形長風送颿一日千里峩峩閩關不逺伊邇省方問俗使節戾止頼神之休去險即夷一觴是奠神其享之尚饗閩憲祭所歴山川之神文維洪武十七年歳次甲子二月己巳朔越二十五日癸巳福建等處提刑按察使陶垕仲副使費復初僉事謝肅何履道謹以牲酒祭於大江淛江蘭溪建寧延平福州山川溪灘諸神曰維孟之春天運載新皇厎其治黜陟羣臣肆我僚友欽承符節再振憲綱爰來閩粤所歴山川自江而浙大溪急灘千縈萬折乃於其間峯巒截嶪闗塞極天波濤攪雪選舟易馬水陸兼行以不寧弗稽王程何以致此由神之靈神靈伊何正直聰明或山川之秀或人中之英有感即通如響應聲噫而風颷呼而雷霆斡旋潮汐舒巻雨暘何神之靈與元氣并變化莫測惟格于誠我亦誠止神毋我怨我答神休一觴是奠尚饗祭先祖丁㠗墓文金華起伏下作曲池四應眀特孕秀實竒惟我祖考卜吉於茲孫枝衍茂此惟其時肆我小子讀書誦詩叨逢聖主擢在法司舉善錯惡以公不私天子埀憫有過釋之八閩蕩蕩憲節再持斯皆祖考休祉所遺蒼蒼松栢寤寐見之尚饗祭盧宗賢文維年月日親友某等謹以牲酒致祭於亡友盧處士宗賢之靈曰嗚呼大化之行天清地謐人於其間萬物之一其生以死固理之常死非正命胡能不傷嗟乎宗賢何為而死死於盛年又何夭止豈賦命固然於善徒為亦貲産之饒茲為禍階役於公倉知公納數孰量斛敢虧莫直其訴遂幽於圄仰不見天天既􅊬矣人孰爾憐呑聲銜憤發疾以卒孑然孤兒泣抱遺骨朝發龍河夕休鐡甕浮湖絶江波濤不動水神山靈以莫不情䕶爾㳺魂得反故鄉故鄉信美又華其屋宜殯宜柩朝夕奠哭踰月而葬乃練乃祥乃服之禫厥禮孔眀習俗云衰多所忌諱曾不是思奪孝子志嗟乎宗賢母老子弱煢煢寡妻家政奚託所頼賢昆森列髙門老老㓜㓜斯道能敦必恤爾子俾厥家是紹不失士行無改父道益亢厥宗有此能子爾猶不亡嗟乎宗賢爾則已矣顧惟吾徒匪親則友或以年相若或以志相同或以氣相合或以義相從當其寧處樂以詩酒患難之來扶持敢後詎期一别遂至於斯㑹哭柩所肝裂腸摧嗟乎宗賢既卜𤣥室以永其藏其自今日北風蕭蕭銘旌飄飄一觴祖道濡袂長號嗚呼哀哉尚饗行狀薛處士行狀處士諱文珪字廷玉姓薛氏世家河東後徙杭州有昻者宋門下侍郎其弟朝奉大夫杲以昻附㑹時相蔡京恥之因自徙越之上虞至處士七世矣曽祖汝諧妣呉氏祖舜卿妣陳氏李氏父澄則李氏出娶貝氏生二子長即處士處士生有美質稍長剛介負義受業於鄉先生文靖余公元老當元至順末以明詩應江浙行省鄉試不得志時朝廷亦罷科舉處士掃一室取經史百氏書窮日夜誦讀學以益贍及至正中科舉再行處士曰嘻吾將終老矣不復與多士相角藝以取利逹於吾兒則有望焉亟遣其子才用受學於今御史中丞劉公基時劉公寓於越與處士生同年毎以老兄呼處士云及劉公還括蒼又遣從今禮部尚書錢公用壬以卒所學蓋二公皆名進士邃於春秋而才用承其指授充然有得將出其緒餘以决勝文場遭天下大亂遂自蔽於荒閒寂寞之地意忼慨也處士則勉之曰學在我隠顯以時何必躁進邪處士性孝友於父母能盡子道母嘗患風攣跬步莫移雖溲便亦處士扶持之油油翼翼常在左右母殁哀毁甚不數月復喪厥父葬祭一不違禮且廬於墓側南行臺御史大夫慶童公知處士善事親無間於死生作孝思二大字以嘉之處士常自誦其父遺訓曰非勤無以立事非儉無以持家勤儉二字吾袖簡也復書於屏使後之人有以觀省母弟文瑞及其婦皆早亡撫孤姪如已子其孤女則擇儒家子嫁之奩貲一從其所欲族姻之貧者或假貸不問有無而賙之恐後至其非義以取雖一錢不與與朋友交不以勢利相翕合惟義之歸聞人之為善也雖小必稱譽之其為不善也雖未著必折以正言使遷於善故咸畏愛之尋常中恂恂然若無能為及事變來乘機出捷無難處者未嘗有憂色喜飲酒或獨酌或㑹賔客醉則朗詠古詩文以自適於文辭肆筆而成不事綴緝於為詩豪壯激烈無世俗卑弱氣然藁就輙棄之於書善行草當其得意往往有龍虎飛躍之勢已而嘆曰吾第能此而已乎人爭持之以去而莫窺其際也以大明洪武元年春正月十五日卒年五十有八娶餘姚史氏有淑德子男二長即才用次致用女二曰某適同邑盧樞曰某適張韶皆士族又明年秋九月二十有九日才用奉柩葬於縣城西南駱嶺之原以肅之先君子與處士居同里學同門而才用與肅又有同志之好請述處士之行將乞銘於今太史公金華宋先生肅不敢辭竊惟處士篤於孝友重於氣誼敏於文學擇明師以教子通經服先訓以承家裕後不亦賢乎然其才德如是顧獨著美於宗鄉不獲施於世用以振耀聲光乃賫志以殁而得年又止於斯惜也謹為次其行實而備書之誠有俟於筆削焉誄祭菊東黄公誄維昔四明文學聿興以傳以習以及先生先生之師戇菴黄氏其學實博其文則偉凡經授業則貢禮闈先生以試見黜所司維兹有命得失奚較維慎厥修先民是傚稽經考史以丹以鉛以斆學半于五十年先生曰嘻維畜以施予且老矣莫遂吾志肆吾之子由儒而醫於物有濟庶其在兹矧維息女不與凡子既嫁既婚吾無憂矣所憂七十曽未抱孫叶須倫外孫則秀式悦我顔叶魚巾遂來午湖惟于生所及我親朋時節游處馬圖龜書疑義切磨海雲山月載嘯載歌壺觴酬酢簫笙間作鳥飛魚泳亦孔之樂胡失令女以戚其心飲醑弗㫖操弦弗音朔風吹衣孤生悲呌愴矣登舟言旋海徼瞻彼白日亦翳桑榆以吾於世寧可乆居維今之别載見莫必溘焉露晞曽不三日大哉死生吾斯反袂天理固然先生何疑叶魚記孰不富貴或不令終孰不利逹或轉以窮維遯而亨先生有焉不爽於德其歸以全士而及此亦云賢只嗚呼先生其聞予誄墓誌故縣尹李公墓誌銘公諱睿字景明姓李氏廣平府慈州之武安人也通知書律辟書左御史臺補書吏燕南河北道廉訪司入為令史禮部出掾江浙行中省授官承事郎紹興路上虞縣尹秩滿而天下大亂遂家焉以至正二十五年某月某日卒年七十有一權厝蘭阜山下公為人和易有守然不受觸激於是非曲直必折於理乃止其為書佐為書吏為令史在臺憲省部固皆要地而以治文書為事事不得專制然上官往往稱其能為掾浙省值饒信冦至竊入錢唐錢唐富民施宏者隂為鄉導寇平省府致施宏於刑檄公籍其家珠玉金帛充牣列庫其子姓以白金六十斤賂公覬少隠其貲貨公正色厲聲曰去欺官利已以賣法吾不為也遂盡没入之同時掾吏咸推其廉為令上虞歳大旱公方患目既憂民饑且又瞠視災傷周爰阡陌檢騐荒熟而免輸之民服其平公竟以是失左目之明縣有三湖曰白馬曰上妃曰夏蓋灌田一萬三千畝為豪民廢而田之前尹天台林希元定其墾數復為湖林去官而湖復廢公至力復之民獲其利事載中書戸部尚書宣城貢公師泰所撰記中軍興朝廷許凡郡邑得給民為兵以防他盗公諭民以鄉井自相保䕶之義斂旗卧鼓宻守關津使民間嘯呼醜類莫窺虚實不敢動民頼以安公由掾吏至官縣令未嘗理家事悉治於夫人夫人柔嘉勤儉毎俸禄入節用而縮其盈貲以不匱及公居閒衣食所需足以自給杜門黙坐惟以國祚將衰是憂時三子既仕逺方撫從孫繼宗暨夫人之姪彦實如已子萬里宦游常在左右教使成人咸授以室鄉里故人胡文炳嘗主簿湖州之安吉避兵於鄞公迎致其父子於家遇之甚厚以養女妻其季叔儀叔儀及其兄叔明皆有學行蓋深德公公於族姻朋友篤於恩義如此夫人劉氏某之女子男三人曰公茂大同路宣寧縣儒學教諭先卒曰公幹江浙行省宣使從參政董公摶霄總師征淮東死髙郵曰公義順德路録事司判官女二人長適邑士貝瓉次適南行御史臺中丞月魯不華自公殁之十四年為國朝洪武十年八月某日夫人卒年八十一歳公義逺戍海南瓉具喪事所需與繼宗遷公柩以夫人合葬於縣城北三里葉垗之原實十三年冬十月十八日也瓉字彦中隠君子也與余善又以余知公也請錫之銘余謂公廉能之實有諸已平惠之政施諸民與夫篤宗姻朋友之恩義者皆未足以知公之為賢也至其結民兵保鄉井以無事靖之然後可以知公之為賢也蓋當是時鄰境以鄉兵振聲威者或暴横不法或恃勢專殺或力弱而制強殘人命擾城郭於國無益而其身亦不免焉以公較彼若委靡不振然多故之秋克保民社竟全志節以歸全焉若公之賢其可不使邑人之子孫亦知之乎乃序而銘之辭曰維元用人取刀筆卿相守令階此出公資吏理發儒術階從憲部掾江浙年勞及格聞天闕緋衣象笏超禄秩作宰虞丘歳三閲於時饑饉邦卼臲廉能著績誠可述復湖灌田秔稌粟治兵無譁民以謐懸車杜門全志節七十一年返𤣥室杜德莊墓誌銘君諱肅字德莊姓杜氏杜氏逺有代序自赫家南陽行道以大將軍顯於秦後三世至御史大夫延年家茂陵以佐霍光定册顯於漢又九世至當陽侯預家京兆以經術功勲顯於晉又十一世至修文館學士審言以文章顯於唐又十一世至太史祈國公衍家越之山隂以相業顯於宋又十一世而至君自君以上四五世入元家上虞之五大夫里未有顯者君㓜孤而貧聰敏絶人未就外傅已知字書於語孟皆能黙誦稍稍長語於人曰吾之先世有顯人至我而不耀奚以為子孫哉即委志於學初大夫里在宋時㕘政李莊簡公暨公之壻直顯謨閣潘公徳郛咸居焉徳郛二子友端友恭受業新安朱子朱子嘗過化其地迨元季四方大夫士多寓於此若臨海郭秉心天台朱伯言餘姚景德輝三先生者或避兵或卜居或教授而君皆得從之游以學詩書春秋刻勵艱辛攻舉子業將戰藝鄉闈天下已板蕩不復有干禄意盤旋里閭授徒自給以養其母值大明龍興以洪武四年秋抱春秋就試江浙省中其科五年春與計偕有㫖免㑹試廷對授從仕郎知萊州府福山縣賜緋衣銀帶謝恩奉天門下仍給舟車往之所治既至召父老諭之曰兹雖小邑然東海有魚鹽之利榖麥桑棗之植馬牛驢騾羊豕之畜足以備衣食汝宜勉子弟於孝悌毋干刑罰又召軍民諭之曰編戸若干𨽻於軍者半之是民倍於差役民日迫軍日裕吾何以為治今計軍田復役外餘田與民一體庶其平允然莱夷在齊東俗悍愎而夸詐聞君令愛惡相半君行事必當於理一無所撓既三月山東省遣宣使至邑選民間驢騾充輓運凡若干匹乙有騾而善走者在選中已出境宣使以駑蹇者易而歸之已乙訴於憲司以君為知情實不知也及逮君於獄君曰拷掠鞭笞何罪不服恨不得擊登聞鼓以泄吾寃執法者怒竟以深文中君君臨刑神色不變仰天歎曰命夫非吾罪而至此吾安吾命矣年三十有三是年冬十一月二十九日也從弟慎函骨南歸六年夏四月一日葬永豐鄉玉祥里韓}
   - {type: page-break, offset: 815, content: '', id: KR4e0021_WYG_007-16a, image: WYG1228/WYG1228-0160a.png}
   - {type: page-break, offset: 815, content: '', id: KR4e0021_WYG_007-16b, image: WYG1228/WYG1228-0160b.png}
@@ -622,4 +655,4 @@ markers:
 
       ', id: KR4e0021_krp_015-bkkkrnewl41}
   back: []
-hash: sha256:c669e52201b42f138b16896d7a15b2f297896ce312835471b142c55049cd94ce
+hash: sha256:452789dd7ecf3bee4b697631eeaa950b4bad1e8154005b87aa9b1de8948cd12f
